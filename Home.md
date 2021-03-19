@@ -2,5 +2,5 @@
 # MicroPython LCD Wiki
 <br>
 <br>
-Welcome to the MicroPython LCD Wiki! We are currently working on this page.
- - Sorry for the inconvenience.
+Welcome to the MicroPython LCD Wiki! Here is some stuff you might want to know:<br>
+[LCD Pinout](/lcd-pinout)
