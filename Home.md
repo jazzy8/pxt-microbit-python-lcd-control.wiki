@@ -3,4 +3,4 @@
 <br>
 <br>
 Welcome to the MicroPython LCD Wiki! Here is some stuff you might want to know:<br>
-[LCD Pinout](/lcd-pinout)
+[LCD Pinout](https://github.com/jazzy8/pxt-microbit-python-lcd-control/wiki/lcd_pinout/)
